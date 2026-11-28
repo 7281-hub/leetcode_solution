@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/7281-hub/leetcode_solution/tree/master/0128-longest-consecutive-sequence) |
 | [0560-subarray-sum-equals-k](https://github.com/7281-hub/leetcode_solution/tree/master/0560-subarray-sum-equals-k) |
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/7281-hub/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 ## Greedy
 |  |
 | ------- |
