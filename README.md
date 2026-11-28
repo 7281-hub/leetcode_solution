@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/7281-hub/leetcode_solution/tree/master/0560-subarray-sum-equals-k) |
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
+| [0643-maximum-average-subarray-i](https://github.com/7281-hub/leetcode_solution/tree/master/0643-maximum-average-subarray-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/7281-hub/leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/7281-hub/leetcode_solution/tree/master/0643-maximum-average-subarray-i) |
 ## Linked List
 |  |
 | ------- |
