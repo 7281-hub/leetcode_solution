@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/7281-hub/leetcode_solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0053-maximum-subarray](https://github.com/7281-hub/leetcode_solution/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/7281-hub/leetcode_solution/tree/master/0152-maximum-product-subarray) |
+| [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 ## Math
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/7281-hub/leetcode_solution/tree/master/0031-next-permutation) |
 | [0349-intersection-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
+| [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 ## String
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/7281-hub/leetcode_solution/tree/master/0242-valid-anagram) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/7281-hub/leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0387-first-unique-character-in-a-string](https://github.com/7281-hub/leetcode_solution/tree/master/0387-first-unique-character-in-a-string) |
+| [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 ## Binary Search
 |  |
 | ------- |
@@ -206,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/7281-hub/leetcode_solution/tree/master/0128-longest-consecutive-sequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
