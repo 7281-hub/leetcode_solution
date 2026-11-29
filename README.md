@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/7281-hub/leetcode_solution/tree/master/0643-maximum-average-subarray-i) |
+| [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/7281-hub/leetcode_solution/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/7281-hub/leetcode_solution/tree/master/0152-maximum-product-subarray) |
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 ## Math
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 ## String
 |  |
 | ------- |
@@ -213,4 +216,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
