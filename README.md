@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0112-path-sum) |
+| [0700-search-in-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0112-path-sum) |
+| [0700-search-in-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0700-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -275,4 +277,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0112-path-sum) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
