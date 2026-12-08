@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/7281-hub/leetcode_solution/tree/master/0643-maximum-average-subarray-i) |
 | [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/7281-hub/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/7281-hub/leetcode_solution/tree/master/1732-find-the-highest-altitude) |
 | [0238-product-of-array-except-self](https://github.com/7281-hub/leetcode_solution/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/7281-hub/leetcode_solution/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/7281-hub/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/2215-find-the-difference-of-two-arrays) |
 | [0128-longest-consecutive-sequence](https://github.com/7281-hub/leetcode_solution/tree/master/0128-longest-consecutive-sequence) |
 | [0560-subarray-sum-equals-k](https://github.com/7281-hub/leetcode_solution/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/7281-hub/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Divide and Conquer
 |  |
 | ------- |
