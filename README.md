@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
+| [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 ## Math
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/7281-hub/leetcode_solution/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/7281-hub/leetcode_solution/tree/master/0268-missing-number) |
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
+| [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
+| [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
+| [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -323,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
+| [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 ## Binary Lifting
 |  |
 | ------- |
