@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/7281-hub/leetcode_solution/tree/master/0525-contiguous-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0040-combination-sum-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0040-combination-sum-ii) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/7281-hub/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0525-contiguous-array](https://github.com/7281-hub/leetcode_solution/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/7281-hub/leetcode_solution/tree/master/0053-maximum-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Sorting
 |  |
 | ------- |
@@ -270,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
 | [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -307,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/7281-hub/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
 | [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
