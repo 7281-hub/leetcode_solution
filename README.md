@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/7281-hub/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0525-contiguous-array](https://github.com/7281-hub/leetcode_solution/tree/master/0525-contiguous-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
+| [0040-combination-sum-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0040-combination-sum-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -330,4 +331,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
