@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/7281-hub/leetcode_solution/tree/master/0152-maximum-product-subarray) |
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
+| [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
 ## Math
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/7281-hub/leetcode_solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
+| [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
 ## Binary Search
 |  |
 | ------- |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/7281-hub/leetcode_solution/tree/master/0050-powx-n) |
 | [0021-merge-two-sorted-lists](https://github.com/7281-hub/leetcode_solution/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0206-reverse-linked-list) |
+| [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
 ## Pigeonhole Principle
 |  |
 | ------- |
