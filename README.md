@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0041-first-missing-positive](https://github.com/7281-hub/leetcode_solution/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0045-jump-game-ii) |
+| [0059-spiral-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0059-spiral-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/7281-hub/leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/7281-hub/leetcode_solution/tree/master/0867-transpose-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0059-spiral-matrix-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/7281-hub/leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/7281-hub/leetcode_solution/tree/master/0867-transpose-matrix) |
 | [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
+| [0059-spiral-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0059-spiral-matrix-ii) |
 ## Queue
 |  |
 | ------- |
