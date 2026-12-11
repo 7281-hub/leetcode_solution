@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/7281-hub/leetcode_solution/tree/master/0268-missing-number) |
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
 | [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
+| [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
 | [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
+| [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
 ## Binary Search
 |  |
 | ------- |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/7281-hub/leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/7281-hub/leetcode_solution/tree/master/0867-transpose-matrix) |
+| [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
 ## Queue
 |  |
 | ------- |
