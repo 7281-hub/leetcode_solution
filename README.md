@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/7281-hub/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
+| [0061-rotate-list](https://github.com/7281-hub/leetcode_solution/tree/master/0061-rotate-list) |
 ## String
 |  |
 | ------- |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/7281-hub/leetcode_solution/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0206-reverse-linked-list) |
+| [0061-rotate-list](https://github.com/7281-hub/leetcode_solution/tree/master/0061-rotate-list) |
 ## Simulation
 |  |
 | ------- |
