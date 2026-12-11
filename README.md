@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0040-combination-sum-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0041-first-missing-positive](https://github.com/7281-hub/leetcode_solution/tree/master/0041-first-missing-positive) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0041-first-missing-positive](https://github.com/7281-hub/leetcode_solution/tree/master/0041-first-missing-positive) |
 ## Divide and Conquer
 |  |
 | ------- |
