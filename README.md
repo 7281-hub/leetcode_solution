@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
 | [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
 | [0479-largest-palindrome-product](https://github.com/7281-hub/leetcode_solution/tree/master/0479-largest-palindrome-product) |
+| [0483-smallest-good-base](https://github.com/7281-hub/leetcode_solution/tree/master/0483-smallest-good-base) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
+| [0483-smallest-good-base](https://github.com/7281-hub/leetcode_solution/tree/master/0483-smallest-good-base) |
 ## Greedy
 |  |
 | ------- |
