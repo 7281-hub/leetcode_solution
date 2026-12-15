@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0223-rectangle-area](https://github.com/7281-hub/leetcode_solution/tree/master/0223-rectangle-area) |
 | [0371-sum-of-two-integers](https://github.com/7281-hub/leetcode_solution/tree/master/0371-sum-of-two-integers) |
 | [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
+| [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/7281-hub/leetcode_solution/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0206-reverse-linked-list) |
 | [0061-rotate-list](https://github.com/7281-hub/leetcode_solution/tree/master/0061-rotate-list) |
+| [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
 ## Simulation
 |  |
 | ------- |
@@ -384,4 +386,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
+| [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
