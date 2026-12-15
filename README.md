@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 | [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
 | [0007-reverse-integer](https://github.com/7281-hub/leetcode_solution/tree/master/0007-reverse-integer) |
+| [0223-rectangle-area](https://github.com/7281-hub/leetcode_solution/tree/master/0223-rectangle-area) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -367,4 +368,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0040-combination-sum-ii) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/7281-hub/leetcode_solution/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
