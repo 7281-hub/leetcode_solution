@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/7281-hub/leetcode_solution/tree/master/0189-rotate-array) |
 | [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 | [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
+| [0007-reverse-integer](https://github.com/7281-hub/leetcode_solution/tree/master/0007-reverse-integer) |
 ## Prefix Sum
 |  |
 | ------- |
