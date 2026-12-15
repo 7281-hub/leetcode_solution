@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
 | [0007-reverse-integer](https://github.com/7281-hub/leetcode_solution/tree/master/0007-reverse-integer) |
 | [0223-rectangle-area](https://github.com/7281-hub/leetcode_solution/tree/master/0223-rectangle-area) |
+| [0371-sum-of-two-integers](https://github.com/7281-hub/leetcode_solution/tree/master/0371-sum-of-two-integers) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/7281-hub/leetcode_solution/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/7281-hub/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0268-missing-number](https://github.com/7281-hub/leetcode_solution/tree/master/0268-missing-number) |
+| [0371-sum-of-two-integers](https://github.com/7281-hub/leetcode_solution/tree/master/0371-sum-of-two-integers) |
 ## Recursion
 |  |
 | ------- |
