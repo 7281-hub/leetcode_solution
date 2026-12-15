@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/7281-hub/leetcode_solution/tree/master/0371-sum-of-two-integers) |
 | [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
 | [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
+| [0479-largest-palindrome-product](https://github.com/7281-hub/leetcode_solution/tree/master/0479-largest-palindrome-product) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -391,4 +392,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
+## Enumeration
+|  |
+| ------- |
+| [0479-largest-palindrome-product](https://github.com/7281-hub/leetcode_solution/tree/master/0479-largest-palindrome-product) |
 <!---LeetCode Topics End-->
