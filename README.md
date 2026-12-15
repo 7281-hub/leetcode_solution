@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/7281-hub/leetcode_solution/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0045-jump-game-ii) |
 | [0059-spiral-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0059-spiral-matrix-ii) |
+| [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/7281-hub/leetcode_solution/tree/master/0007-reverse-integer) |
 | [0223-rectangle-area](https://github.com/7281-hub/leetcode_solution/tree/master/0223-rectangle-area) |
 | [0371-sum-of-two-integers](https://github.com/7281-hub/leetcode_solution/tree/master/0371-sum-of-two-integers) |
+| [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -374,4 +376,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/7281-hub/leetcode_solution/tree/master/0223-rectangle-area) |
+## Design
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
+## Randomized
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
 <!---LeetCode Topics End-->
