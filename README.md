@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0045-jump-game-ii) |
 | [0059-spiral-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0059-spiral-matrix-ii) |
 | [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/7281-hub/leetcode_solution/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
 | [0061-rotate-list](https://github.com/7281-hub/leetcode_solution/tree/master/0061-rotate-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/7281-hub/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/7281-hub/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 ## Counting
 |  |
 | ------- |
