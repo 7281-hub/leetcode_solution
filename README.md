@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0059-spiral-matrix-ii) |
 | [0384-shuffle-an-array](https://github.com/7281-hub/leetcode_solution/tree/master/0384-shuffle-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
+| [0713-subarray-product-less-than-k](https://github.com/7281-hub/leetcode_solution/tree/master/0713-subarray-product-less-than-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/7281-hub/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0525-contiguous-array](https://github.com/7281-hub/leetcode_solution/tree/master/0525-contiguous-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/7281-hub/leetcode_solution/tree/master/0713-subarray-product-less-than-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0483-smallest-good-base](https://github.com/7281-hub/leetcode_solution/tree/master/0483-smallest-good-base) |
+| [0713-subarray-product-less-than-k](https://github.com/7281-hub/leetcode_solution/tree/master/0713-subarray-product-less-than-k) |
 ## Greedy
 |  |
 | ------- |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/7281-hub/leetcode_solution/tree/master/0643-maximum-average-subarray-i) |
 | [0209-minimum-size-subarray-sum](https://github.com/7281-hub/leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
+| [0713-subarray-product-less-than-k](https://github.com/7281-hub/leetcode_solution/tree/master/0713-subarray-product-less-than-k) |
 ## Linked List
 |  |
 | ------- |
