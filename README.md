@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/7281-hub/leetcode_solution/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/7281-hub/leetcode_solution/tree/master/0075-sort-colors) |
 ## Sliding Window
 |  |
 | ------- |
@@ -407,4 +408,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0479-largest-palindrome-product](https://github.com/7281-hub/leetcode_solution/tree/master/0479-largest-palindrome-product) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/7281-hub/leetcode_solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
