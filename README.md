@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [0713-subarray-product-less-than-k](https://github.com/7281-hub/leetcode_solution/tree/master/0713-subarray-product-less-than-k) |
 | [0027-remove-element](https://github.com/7281-hub/leetcode_solution/tree/master/0027-remove-element) |
+| [0845-longest-mountain-in-array](https://github.com/7281-hub/leetcode_solution/tree/master/0845-longest-mountain-in-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
 | [0096-unique-binary-search-trees](https://github.com/7281-hub/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 | [0045-jump-game-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0045-jump-game-ii) |
+| [0845-longest-mountain-in-array](https://github.com/7281-hub/leetcode_solution/tree/master/0845-longest-mountain-in-array) |
 ## Math
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/7281-hub/leetcode_solution/tree/master/0061-rotate-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [0027-remove-element](https://github.com/7281-hub/leetcode_solution/tree/master/0027-remove-element) |
+| [0845-longest-mountain-in-array](https://github.com/7281-hub/leetcode_solution/tree/master/0845-longest-mountain-in-array) |
 ## String
 |  |
 | ------- |
@@ -408,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0479-largest-palindrome-product](https://github.com/7281-hub/leetcode_solution/tree/master/0479-largest-palindrome-product) |
+| [0845-longest-mountain-in-array](https://github.com/7281-hub/leetcode_solution/tree/master/0845-longest-mountain-in-array) |
 ## Bubble Sort
 |  |
 | ------- |
