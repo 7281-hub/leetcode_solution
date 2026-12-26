@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0234-palindrome-linked-list) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/7281-hub/leetcode_solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## String
 |  |
 | ------- |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0234-palindrome-linked-list) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/7281-hub/leetcode_solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## Simulation
 |  |
 | ------- |
