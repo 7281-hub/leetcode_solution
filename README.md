@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/7281-hub/leetcode_solution/tree/master/0027-remove-element) |
 | [0845-longest-mountain-in-array](https://github.com/7281-hub/leetcode_solution/tree/master/0845-longest-mountain-in-array) |
 | [0141-linked-list-cycle](https://github.com/7281-hub/leetcode_solution/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 ## String
 |  |
 | ------- |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0041-first-missing-positive](https://github.com/7281-hub/leetcode_solution/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/7281-hub/leetcode_solution/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/7281-hub/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0141-linked-list-cycle](https://github.com/7281-hub/leetcode_solution/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/7281-hub/leetcode_solution/tree/master/0061-rotate-list) |
 | [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
 | [0141-linked-list-cycle](https://github.com/7281-hub/leetcode_solution/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 ## Simulation
 |  |
 | ------- |
