@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/7281-hub/leetcode_solution/tree/master/0845-longest-mountain-in-array) |
 | [0141-linked-list-cycle](https://github.com/7281-hub/leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 ## String
 |  |
 | ------- |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0382-linked-list-random-node](https://github.com/7281-hub/leetcode_solution/tree/master/0382-linked-list-random-node) |
 | [0141-linked-list-cycle](https://github.com/7281-hub/leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/7281-hub/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 ## Simulation
 |  |
 | ------- |
