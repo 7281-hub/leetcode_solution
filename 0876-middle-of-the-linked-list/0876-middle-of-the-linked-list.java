@@ -12,9 +12,6 @@ class Solution {
     public ListNode middleNode(ListNode head) {
       ListNode fast=head,slow=head;
       while(fast!=null && fast.next!=null){
-        if(fast.next.next==null){
-            return slow.next;
-        }
         slow=slow.next;
         fast=fast.next.next;
       }  
