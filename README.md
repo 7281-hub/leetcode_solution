@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/7281-hub/leetcode_solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0143-reorder-list](https://github.com/7281-hub/leetcode_solution/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/7281-hub/leetcode_solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [1669-merge-in-between-linked-lists](https://github.com/7281-hub/leetcode_solution/tree/master/1669-merge-in-between-linked-lists) |
 ## Simulation
 |  |
 | ------- |
