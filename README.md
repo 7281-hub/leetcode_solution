@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/7281-hub/leetcode_solution/tree/master/0567-permutation-in-string) |
 | [0010-regular-expression-matching](https://github.com/7281-hub/leetcode_solution/tree/master/0010-regular-expression-matching) |
 | [0043-multiply-strings](https://github.com/7281-hub/leetcode_solution/tree/master/0043-multiply-strings) |
+| [1663-smallest-string-with-a-given-numeric-value](https://github.com/7281-hub/leetcode_solution/tree/master/1663-smallest-string-with-a-given-numeric-value) |
 ## Binary Search
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/7281-hub/leetcode_solution/tree/master/0011-container-with-most-water) |
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
 | [0045-jump-game-ii](https://github.com/7281-hub/leetcode_solution/tree/master/0045-jump-game-ii) |
+| [1663-smallest-string-with-a-given-numeric-value](https://github.com/7281-hub/leetcode_solution/tree/master/1663-smallest-string-with-a-given-numeric-value) |
 ## Hash Table
 |  |
 | ------- |
