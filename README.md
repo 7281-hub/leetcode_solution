@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/7281-hub/leetcode_solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0143-reorder-list](https://github.com/7281-hub/leetcode_solution/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/7281-hub/leetcode_solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [0148-sort-list](https://github.com/7281-hub/leetcode_solution/tree/master/0148-sort-list) |
 ## String
 |  |
 | ------- |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/7281-hub/leetcode_solution/tree/master/1382-balance-a-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/7281-hub/leetcode_solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0148-sort-list](https://github.com/7281-hub/leetcode_solution/tree/master/0148-sort-list) |
 ## Sorting
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/7281-hub/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/7281-hub/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/7281-hub/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
+| [0148-sort-list](https://github.com/7281-hub/leetcode_solution/tree/master/0148-sort-list) |
 ## Counting
 |  |
 | ------- |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/7281-hub/leetcode_solution/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/7281-hub/leetcode_solution/tree/master/0160-intersection-of-two-linked-lists) |
 | [1669-merge-in-between-linked-lists](https://github.com/7281-hub/leetcode_solution/tree/master/1669-merge-in-between-linked-lists) |
+| [0148-sort-list](https://github.com/7281-hub/leetcode_solution/tree/master/0148-sort-list) |
 ## Simulation
 |  |
 | ------- |
@@ -442,4 +446,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/7281-hub/leetcode_solution/tree/master/0075-sort-colors) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/7281-hub/leetcode_solution/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
